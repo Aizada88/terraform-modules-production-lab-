@@ -1,0 +1,15 @@
+project_name      = "modules-lab"
+environment       = "dev"
+primary_region    = "us-east-1"
+secondary_region  = "us-east-2"
+vpc_id            = "vpc-xxxxxxxx"
+subnet_id         = "subnet-xxxxxxxx"
+allowed_ssh_cidr  = "0.0.0.0/0"
+ami_id            = "ami-xxxxxxxx"
+key_name          = "my-existing-keypair"
+
+instance_type_by_workspace = {
+  default = "t2.micro"
+  dev     = "t2.micro"
+  prod    = "t3.small"
+}
